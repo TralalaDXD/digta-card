@@ -2,4 +2,5 @@
 data/cards.json
 .DS_Store
 node_modules/
+dist/
 git-assistant-ssh.bat

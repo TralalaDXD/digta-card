@@ -81,3 +81,10 @@ const cards = found.map(({ slug, base, thumb, meta }, i) => ({
 await mkdir("data", { recursive: true });
 await writeFile(OUT_FILE, JSON.stringify(cards, null, 2) + "\n");
 console.log(`Katalog dibuat: ${cards.length} kartu -> ${OUT_FILE}`);
+import { cp, rm } from "node:fs/promises";
+await rm("dist", { recursive: true, force: true });
+await mkdir("dist", { recursive: true });
+for (const p of ["index.html", "assets", "card", "data"]) {
+  await cp(p, `dist/${p}`, { recursive: true });
+}
+console.log("Folder dist siap di-deploy");
