@@ -6,7 +6,7 @@
 // 1. Konfigurasi Aset Logo (Opsional: isi kedua path jika memakai 2 file SVG berbeda untuk Light & Dark Mode)
 const LOGO_CONFIG = {
   light: "assets/images/digta-lockup-horizontal.svg",
-  dark: "assets/images/digta-lockup-horizontal.svg"
+  dark: "assets/images/digta-lockup-horizontal-dark.svg"
 };
 
 // 2. Data katalog dibuat otomatis oleh scripts/build-catalog.mjs (data/cards.json)
