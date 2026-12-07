@@ -95,6 +95,20 @@ Semua path di katalog bersifat relatif, jadi aman dengan subpath repo.
    - Environment variable (opsional): `NODE_VERSION=20`
 3. Setiap push ke GitHub memicu build dan deploy otomatis.
 
+### Cloudflare Workers (Workers Builds)
+
+Cloudflare kini merekomendasikan Workers dibanding Pages. Konfigurasinya ada di `wrangler.jsonc`
+(`assets.directory` = `./dist`). Folder `dist/` dan `data/cards.json` dibuat oleh skrip build,
+jadi **build command wajib diisi**; kalau tidak, katalog menampilkan pesan "Data katalog belum tersedia".
+
+1. **Workers & Pages → Create → Import a repository**, pilih repo.
+2. Di **Settings → Build**, isi:
+   - Build command: `npm run build` (atau `node scripts/build-catalog.mjs`)
+   - Deploy command: `npx wrangler deploy`
+   - Root directory: kosongkan
+   - Variable (opsional): `NODE_VERSION=20`
+3. Setiap push ke GitHub memicu build dan deploy otomatis.
+
 ## Menguji Secara Lokal (Opsional)
 
 Membuka `index.html` langsung dengan `file://` tidak akan berfungsi karena browser memblokir `fetch`. Gunakan server lokal:
