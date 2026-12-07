@@ -1,5 +1,5 @@
 # DIGTA Greeting Card Catalog (Otomatis)
-
+> MAsih gagal deploy cf
 Katalog kartu ucapan statis. Daftar kartu **terisi otomatis** dari folder `card/`:
 tambah folder kartu baru, push ke GitHub, dan katalog ikut diperbarui saat deploy.
 
